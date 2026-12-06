@@ -1,0 +1,14 @@
+# Ambiente virtual
+.venv/
+
+# Arquivos temporários do Python e do Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Senhas e configurações locais
+.env
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
