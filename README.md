@@ -47,14 +47,14 @@ _Resultados iniciais (primeira olhada nos dados):_
 - A base tem valores impossíveis que precisam ser tratados antes de qualquer conclusão.
 
 ## 📜 Estrutura do Projeto
-├── README.md
+```├── README.md
 ├── data
 │ ├── processed
 │ └── raw
 ├── notebooks
 ├── reports
 │ └── figures
-└── requirements.txt
+└── requirements.txt```
 
 ## 🚧 Próximos Passos
 - Limpeza e tratamento de outliers
